@@ -1,0 +1,128 @@
+# 🌦️ Climate Pattern Clustering Dashboard
+
+## 📌 Project Overview
+
+The **Climate Pattern Clustering Dashboard** is a data science project that analyzes historical weather patterns across 10 major Indian cities using machine learning.
+
+The project uses Exploratory Data Analysis (EDA), feature engineering, and the K-Means clustering algorithm to identify different climate patterns based on weather conditions.
+
+The project features an interactive Streamlit dashboard that allows users to explore climate patterns through:
+
+Adjustable number of clusters using a slider.
+
+City-wise filtering of weather observations.
+
+Interactive scatter plots for exploring weather relationships.
+
+Dataset statistics and clustering information.
+
+Automated climate highlights identifying clusters with the highest average precipitation, temperature, and wind speed.
+
+## 🎯 Objectives
+
+- Analyze historical weather data from Indian cities.
+- Perform data cleaning and exploratory data analysis.
+- Engineer meaningful features from weather variables.
+- Identify different climate patterns using K-Means clustering.
+- Evaluate clustering performance using the Silhouette Score.
+- Develop an interactive dashboard to visualize the findings.
+
+## 📊 Dataset
+
+- **Dataset:** Indian Daily Weather Data (2000–2024)
+- **Geographical coverage:** 10 Indian cities.
+- **Data type:** Historical daily weather observations.
+
+Weather variables include temperature, precipitation, and wind speed.
+
+## ⚙️ Methodology
+
+1. **Data Cleaning:** Handled data quality issues and prepared the dataset for analysis.
+2. **Exploratory Data Analysis:** Examined weather distributions, trends, and relationships through visualizations.
+3. **Feature Engineering:** Created meaningful features, including average temperature and temperature range.
+4. **Feature Scaling:** Standardized numerical features before clustering.
+5. **K-Means Clustering:** Applied K-Means to group observations based on similar weather characteristics.
+6. **Model Evaluation:** Compared different cluster configurations using the Silhouette Score.
+7. **Cluster Interpretation:** Analyzed cluster characteristics using their average weather measurements.
+
+## 🤖 Model Results
+
+The K-Means algorithm with **3 clusters** achieved the highest Silhouette Score among the tested configurations, approximately **0.3006**.
+
+The three clusters represent different weather characteristics:
+
+- **Cluster 0:** High precipitation and relatively high wind speeds.
+- **Cluster 1:** Very low precipitation and a larger temperature range.
+- **Cluster 2:** Higher average temperatures with relatively low precipitation.
+
+These clusters help identify distinct weather patterns across the selected cities.
+
+## 📈 Interactive Dashboard
+
+The project includes a Streamlit dashboard that presents climate analysis and clustering results through interactive visualizations.
+
+The dashboard allows users to explore weather patterns and understand the characteristics of the identified clusters.
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Plotly
+- Scikit-learn
+- Streamlit
+- Jupyter Notebook
+
+## 📂 Project Structure
+
+```text
+Climate_Project/
+│
+├── app.py
+├── eda.ipynb
+├── india_2000_2024_daily_weather.csv.xlsx
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+## 🚀 How to Run the Project
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd Climate_Project
+```
+
+**3. Install the required libraries**
+
+```bash
+pip install -r requirements.txt
+```
+
+**4. Run the Streamlit application**
+
+```bash
+streamlit run app.py
+```
+
+## 💡 Key Learning Outcomes
+
+- Practical experience in data preprocessing and EDA.
+- Understanding feature engineering and feature scaling.
+- Applying unsupervised machine learning techniques.
+- Evaluating clustering models using Silhouette Scores.
+- Building interactive data visualization dashboards using Streamlit.
+
+## 👩‍💻 Author
+
+**Masuna Srilekha**
+
+B.Tech Student | Aspiring Data Analyst & Python Developer
